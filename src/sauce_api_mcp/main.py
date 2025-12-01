@@ -1,4 +1,5 @@
 import base64
+import os
 
 from mcp.server import FastMCP
 from typing import Dict, Any, Union, Optional, List  # For type hinting dicts
